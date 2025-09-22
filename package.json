@@ -10,6 +10,11 @@
     "lint": "eslint . --fix",
     "typecheck": "nuxt typecheck"
   },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@latest"
+    }
+  },
   "dependencies": {
     "@iconify-json/lucide": "^1.2.68",
     "@iconify-json/simple-icons": "^1.2.52",
