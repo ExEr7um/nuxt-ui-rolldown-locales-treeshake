@@ -1,4 +1,6 @@
 <script setup>
+import { en as nuxtUiEn, ru as nuxtUiRu } from '@nuxt/ui/locale'
+
 useHead({
   meta: [{ name: 'viewport', content: 'width=device-width, initial-scale=1' }],
   link: [{ rel: 'icon', href: '/favicon.ico' }],
@@ -20,10 +22,13 @@ useSeoMeta({
   twitterImage: 'https://ui4.nuxt.com/assets/templates/nuxt/starter-light.png',
   twitterCard: 'summary_large_image'
 })
+
+const nuxtUiLocales = { en: nuxtUiEn, ru: nuxtUiRu }
 </script>
 
 <template>
   <UApp>
+    {{ nuxtUiLocales }}
     <UHeader>
       <template #left>
         <NuxtLink to="/">
